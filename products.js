@@ -1,4 +1,28 @@
 window.STORE = {
+  "storeId": "luxuiraegy",
+  "name": "LUXUIRAEGY.COM",
+  "siteUrl": "https://luxuiraegy.com/",
+  "description": {
+    "ar": "قطع ماركات مختارة — اطلب أونلاين وادفع كاش عند الاستلام في مصر.",
+    "en": "Curated designer pieces — order online and pay cash on delivery in Egypt."
+  },
+  "whatsappNumber": "201154178640",
+  "phoneDisplay": "+20 115 417 8640",
+  "phoneLink": "+201154178640",
+  "instagramUrl": "https://instagram.com/luxuiraegy",
+  "instagramHandle": "@luxuiraegy",
+  "currencyLabels": { "ar": "ج.م", "en": "EGP" },
+  "hero": {
+    "image": "https://cdn.jsdelivr.net/gh/ayuuaM/image@main/gucci-shoes/1.jpg",
+    "alt": "Gucci shoes — size 45",
+    "eyebrow": { "ar": "قطع ماركات مختارة · مصر", "en": "Curated designer pieces · Egypt" },
+    "caption": { "ar": "جوتشي · مقاس 45 · زوج واحد فقط", "en": "Gucci · size 45 · one pair only" }
+  },
+  "categories": {
+    "shoes": { "ar": "أحذية", "en": "Shoes" },
+    "jackets": { "ar": "جاكيتات", "en": "Jackets" },
+    "tshirts": { "ar": "تيشيرتات", "en": "T-shirts" }
+  },
   "currency": "EGP",
   "film": { "src": "", "poster": "" },
   "products": [
