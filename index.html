@@ -27,7 +27,7 @@
 <header class="masthead" id="masthead">
   <div class="shell masthead-in">
     <a class="mark" href="#top" id="markLink" aria-label="LUXUIRAEGY.COM">
-      <span class="mark-word">LUXUIRAEGY.COM</span>
+      <span class="mark-word" data-store-name>LUXUIRAEGY.COM</span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Main">
@@ -56,7 +56,7 @@
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="shell hero-in">
       <div class="hero-txt">
-        <p class="eyebrow" data-ar="قطع ماركات مختارة · مصر" data-en="Curated designer pieces · Egypt">Curated designer pieces · Egypt</p>
+        <p class="eyebrow" id="storeEyebrow" data-ar="قطع ماركات مختارة · مصر" data-en="Curated designer pieces · Egypt">Curated designer pieces · Egypt</p>
         <h1>
           <span data-ar="قطعة واحدة." data-en="One piece.">One piece.</span>
           <span data-ar="مقاس واحد." data-en="One size.">One size.</span>
@@ -71,9 +71,9 @@
 
       <figure class="hero-fig">
         <div class="hero-frame">
-          <img src="https://cdn.jsdelivr.net/gh/ayuuaM/image@main/gucci-shoes/1.jpg" alt="Gucci shoes — size 45" width="960" height="1280">
+          <img id="heroImage" src="https://cdn.jsdelivr.net/gh/ayuuaM/image@main/gucci-shoes/1.jpg" alt="Gucci shoes — size 45" width="960" height="1280">
         </div>
-        <figcaption data-ar="جوتشي · مقاس 45 · زوج واحد فقط" data-en="Gucci · size 45 · one pair only">Gucci · size 45 · one pair only</figcaption>
+        <figcaption id="heroCaption" data-ar="جوتشي · مقاس 45 · زوج واحد فقط" data-en="Gucci · size 45 · one pair only">Gucci · size 45 · one pair only</figcaption>
       </figure>
     </div>
   </section>
@@ -248,17 +248,17 @@
 <footer class="foot" id="contact">
   <div class="shell foot-in">
     <div class="foot-mark">
-      <span class="mark-word">LUXUIRAEGY.COM</span>
+      <span class="mark-word" data-store-name>LUXUIRAEGY.COM</span>
       <p data-ar="قطع ماركات مختارة — الدفع عند الاستلام." data-en="Curated designer pieces — cash on delivery.">Curated designer pieces — cash on delivery.</p>
     </div>
     <ul class="foot-links">
-      <li><a href="https://wa.me/201154178640" target="_blank" rel="noopener"><span data-ar="واتساب" data-en="WhatsApp">WhatsApp</span> <span dir="ltr">+20 115 417 8640</span></a></li>
-      <li><a href="tel:+201154178640"><span data-ar="اتصال" data-en="Call">Call</span> <span dir="ltr">+20 115 417 8640</span></a></li>
-      <li><a href="https://instagram.com/luxuiraegy" target="_blank" rel="noopener"><span data-ar="انستجرام" data-en="Instagram">Instagram</span> <span dir="ltr">@luxuiraegy</span></a></li>
+      <li><a id="storeWhatsApp" href="https://wa.me/201154178640" target="_blank" rel="noopener"><span data-ar="واتساب" data-en="WhatsApp">WhatsApp</span> <span dir="ltr" id="storePhone">+20 115 417 8640</span></a></li>
+      <li><a id="storePhoneLink" href="tel:+201154178640"><span data-ar="اتصال" data-en="Call">Call</span> <span dir="ltr" id="storePhoneCall">+20 115 417 8640</span></a></li>
+      <li id="instagramLinkItem"><a id="storeInstagram" href="https://instagram.com/luxuiraegy" target="_blank" rel="noopener"><span data-ar="انستجرام" data-en="Instagram">Instagram</span> <span dir="ltr" id="storeInstagramHandle">@luxuiraegy</span></a></li>
     </ul>
   </div>
   <div class="shell foot-base">
-    <a class="foot-domain" href="https://luxuiraegy.com">LUXUIRAEGY.COM</a>
+    <a class="foot-domain" id="storeSiteLink" href="https://luxuiraegy.com"><span data-store-name>LUXUIRAEGY.COM</span></a>
     <span data-ar="الأسعار بالجنيه المصري · التوصيل لكل المحافظات" data-en="Prices in EGP · Delivery to every governorate">Prices in EGP · Delivery to every governorate</span>
     <span id="year">© 2026 LUXUIRAEGY.COM</span>
   </div>
@@ -290,7 +290,7 @@
 </aside>
 
 <div class="fab-wrap">
-  <a class="fab" href="https://wa.me/201154178640" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <a class="fab" id="floatingWhatsApp" href="https://wa.me/201154178640" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.6-.3h.5c.2 0 .4-.1.6.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.2.3 0 .5.2.4.8 1.3 1.6 1.8.9.6 1.4.7 1.6.5l.6-.7c.2-.2.3-.1.5 0l1.8.9c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg>
   </a>
 </div>
